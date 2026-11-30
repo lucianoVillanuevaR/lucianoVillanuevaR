@@ -36,6 +36,7 @@ Otros proyectos: [Universidad UBB](https://github.com/lucianoVillanuevaR/univers
 
 <p align="center">
   <a href="mailto:lucianovillanuevar@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Contacto por correo electrónico" width="42" /></a>
+  <a href="https://www.linkedin.com/in/luciano-villanueva-5b42b5338/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="Perfil de LinkedIn" width="42" /></a>
 </p>
 
 ## Estadísticas de GitHub
