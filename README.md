@@ -38,6 +38,13 @@ Otros proyectos: [Universidad UBB](https://github.com/lucianoVillanuevaR/univers
   <a href="mailto:lucianovillanuevar@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Contacto por correo electrónico" width="42" /></a>
 </p>
 
+## Estadísticas de GitHub
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=lucianoVillanuevaR&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;hide_rank=true&amp;locale=es" alt="Estadísticas de actividad pública en GitHub" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucianoVillanuevaR&amp;layout=compact&amp;langs_count=6&amp;theme=github_dark&amp;hide_border=true&amp;locale=es" alt="Lenguajes más utilizados en repositorios públicos" />
+</p>
+
 ## Contribuciones
 
 <picture>
