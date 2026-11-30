@@ -9,11 +9,11 @@ Estudiante de último año de Ingeniería en Ejecución en Computación e Inform
 ## Stack tecnológico
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,vite,tailwind,astro&theme=dark&perline=9" alt="TypeScript, JavaScript, Python, HTML, CSS, React, Vite, Tailwind CSS y Astro" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,vite&theme=dark&perline=7" alt="TypeScript, JavaScript, Python, HTML, CSS, React y Vite" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,docker,git,github,vscode&theme=dark&perline=9" alt="Node.js, Express, PostgreSQL, Prisma, Docker, Git, GitHub y VS Code" />
+  <img src="https://skillicons.dev/icons?i=tailwind,astro,nodejs,express,postgres,prisma,docker&theme=dark&perline=7" alt="Tailwind CSS, Astro, Node.js, Express, PostgreSQL, Prisma y Docker" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=linux,debian,arch,bash&theme=dark" alt="Linux, Debian, Arch Linux y Bash" />
+  <img src="https://skillicons.dev/icons?i=linux,debian,arch,bash,git,github,vscode&theme=dark&perline=7" alt="Linux, Debian, Arch Linux, Bash, Git, GitHub y VS Code" />
 </p>
 
 ## Proyectos destacados
@@ -34,7 +34,9 @@ Otros proyectos: [Universidad UBB](https://github.com/lucianoVillanuevaR/univers
 
 ## Contacto
 
-[Correo electrónico](mailto:lucianovillanuevar@gmail.com)
+<p align="center">
+  <a href="mailto:lucianovillanuevar@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Contacto por correo electrónico" width="42" /></a>
+</p>
 
 ## Contribuciones
 
