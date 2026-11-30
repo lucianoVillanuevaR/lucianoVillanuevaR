@@ -39,12 +39,6 @@ Otros proyectos: [Universidad UBB](https://github.com/lucianoVillanuevaR/univers
   <a href="https://www.linkedin.com/in/luciano-villanueva-5b42b5338/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="Perfil de LinkedIn" width="42" /></a>
 </p>
 
-## Estadísticas de GitHub
-
-<p align="center">
-  <a href="https://github.com/lucianoVillanuevaR?tab=repositories"><img src="assets/profile-stats.svg" alt="Estadísticas públicas de GitHub (disponibles tras la primera ejecución del workflow)" /></a>
-</p>
-
 ## Contribuciones
 
 <picture>
