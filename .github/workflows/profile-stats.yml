@@ -1,0 +1,23 @@
+name: Profile statistics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * *'
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate SVG
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile_stats.py
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile-stats.svg
+          git diff --cached --quiet || git commit -m "chore: refresh profile statistics"
+          git push
